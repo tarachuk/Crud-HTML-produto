@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Aluno</title>
+</head>
+<body>
+    <h1>Cadastro de Aluno</h1>
+ 
+    <form action="/adicionar" method="POST">
+        <label>Aluno</label> <br>
+        <input type="text" id="nome" name="nome" required> <br>
+        <br>
+        <label for="turma">Turma</label> <br>
+        <input type="text" id="turma" name="turma" required> <br>
+        <br>
+        <label for="idade">Idade</label> <br>
+        <input type="number" id="idade" name="idade" min="0" required> <br>
+        <br>
+        <label for="email">Email</label> <br>
+        <input type="text" id="email" name="email" required> <br>
+        <br>
+        <input type="submit">
+        </form>
+        <br> <br>
+        <a href="/listar"><button>Listar alunos</button></a><br>
+        <a href="/"><button>Menu Inicial</button></a>
+</body>
+</html>
